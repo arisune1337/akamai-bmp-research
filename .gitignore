@@ -1,0 +1,10 @@
+# Don't commit the actual script — it's copyrighted Akamai code
+*.js.orig
+svTgcMXF8B.js
+svTgcMXF8B.beautified.js
+orig.js
+beautified.js
+
+# Harness / sandbox scratch files
+harness.js
+node_modules/

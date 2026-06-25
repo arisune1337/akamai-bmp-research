@@ -1,0 +1,1193 @@
+===== BLOB 0 (959 bytes) =====
+   0: FUNC          len=944
+   5: PROLOG
+   6: RET/CALL
+   7: LOAD   "wT"
+  12: STORE  slot=0
+  14: LOAD   "cw"
+  19: STORE  slot=0
+  21: DECLvar
+  22: LOAD   "kT"
+  27: STORE  slot=0
+  29: DECLvar
+  30: LOAD   "Eq"
+  35: STORE  slot=0
+  37: PUSHi  2
+  39: PUSHi  0
+  41: PUSHi  12
+  43: PUSHi  0
+  45: PUSHi  10
+  47: PUSHi  0
+  49: PUSHi  11
+  51: PUSHi  0
+  53: PUSHi  20
+  55: PUSHi  0
+  57: PUSHi  17
+  59: PUSHi  0
+  61: PUSHi  13
+  63: PUSHi  0
+  65: PUSHi  6
+  67: PUSHi  0
+  69: PUSHi  5
+  71: PUSHi  0
+  73: PUSHi  0
+  75: PUSHi  0
+  77: PUSHi  3
+  79: PUSHi  0
+  81: PUSHi  21
+  83: PUSHi  0
+  85: PUSHi  18
+  87: PUSHi  0
+  89: PUSHi  22
+  91: PUSHi  0
+  93: PUSHi  19
+  95: PUSHi  0
+  97: PUSHi  7
+  99: PUSHi  0
+ 101: PUSHi  8
+ 103: PUSHi  0
+ 105: PUSHi  14
+ 107: PUSHi  0
+ 109: PUSHi  1
+ 111: PUSHi  0
+ 113: PUSHi  4
+ 115: PUSHi  0
+ 117: PUSHi  16
+ 119: PUSHi  0
+ 121: PUSHi  9
+ 123: PUSHi  0
+ 125: PUSHi  15
+ 127: PUSHi  0
+ 129: .byte 0x8c
+ 130: .byte 0x17
+ 131: PUSHi  0
+ 133: PUSHi  13
+ 135: PUSHi  0
+ 137: PUSHi  11
+ 139: PUSHi  0
+ 141: PUSHi  1
+ 143: PUSHi  0
+ 145: PUSHi  15
+ 147: PUSHi  0
+ 149: PUSHi  20
+ 151: PUSHi  0
+ 153: PUSHi  21
+ 155: PUSHi  0
+ 157: PUSHi  22
+ 159: PUSHi  0
+ 161: PUSHi  2
+ 163: PUSHi  0
+ 165: PUSHi  3
+ 167: PUSHi  0
+ 169: PUSHi  0
+ 171: PUSHi  0
+ 173: PUSHi  9
+ 175: PUSHi  0
+ 177: PUSHi  6
+ 179: PUSHi  0
+ 181: PUSHi  16
+ 183: PUSHi  0
+ 185: PUSHi  12
+ 187: PUSHi  0
+ 189: PUSHi  10
+ 191: PUSHi  0
+ 193: PUSHi  5
+ 195: PUSHi  0
+ 197: PUSHi  18
+ 199: PUSHi  0
+ 201: PUSHi  8
+ 203: PUSHi  0
+ 205: PUSHi  17
+ 207: PUSHi  0
+ 209: PUSHi  7
+ 211: PUSHi  0
+ 213: PUSHi  4
+ 215: PUSHi  0
+ 217: PUSHi  14
+ 219: PUSHi  0
+ 221: PUSHi  19
+ 223: PUSHi  0
+ 225: .byte 0x8c
+ 226: .byte 0x17
+ 227: PUSHi  0
+ 229: PUSHi  22
+ 231: PUSHi  0
+ 233: PUSHi  8
+ 235: PUSHi  0
+ 237: PUSHi  6
+ 239: PUSHi  0
+ 241: PUSHi  16
+ 243: PUSHi  0
+ 245: PUSHi  5
+ 247: PUSHi  0
+ 249: PUSHi  7
+ 251: PUSHi  0
+ 253: PUSHi  10
+ 255: PUSHi  0
+ 257: PUSHi  3
+ 259: PUSHi  0
+ 261: PUSHi  4
+ 263: PUSHi  0
+ 265: PUSHi  19
+ 267: PUSHi  0
+ 269: PUSHi  9
+ 271: PUSHi  0
+ 273: PUSHi  14
+ 275: PUSHi  0
+ 277: PUSHi  13
+ 279: PUSHi  0
+ 281: PUSHi  1
+ 283: PUSHi  0
+ 285: PUSHi  2
+ 287: PUSHi  0
+ 289: PUSHi  11
+ 291: PUSHi  0
+ 293: PUSHi  18
+ 295: PUSHi  0
+ 297: PUSHi  21
+ 299: PUSHi  0
+ 301: PUSHi  20
+ 303: PUSHi  0
+ 305: PUSHi  17
+ 307: PUSHi  0
+ 309: PUSHi  15
+ 311: PUSHi  0
+ 313: PUSHi  0
+ 315: PUSHi  0
+ 317: PUSHi  12
+ 319: PUSHi  0
+ 321: .byte 0x8c
+ 322: .byte 0x17
+ 323: PUSHi  0
+ 325: PUSHi  9
+ 327: PUSHi  0
+ 329: PUSHi  1
+ 331: PUSHi  0
+ 333: PUSHi  6
+ 335: PUSHi  0
+ 337: PUSHi  15
+ 339: PUSHi  0
+ 341: PUSHi  4
+ 343: PUSHi  0
+ 345: PUSHi  16
+ 347: PUSHi  0
+ 349: PUSHi  7
+ 351: PUSHi  0
+ 353: PUSHi  18
+ 355: PUSHi  0
+ 357: PUSHi  22
+ 359: PUSHi  0
+ 361: PUSHi  17
+ 363: PUSHi  0
+ 365: PUSHi  20
+ 367: PUSHi  0
+ 369: PUSHi  2
+ 371: PUSHi  0
+ 373: PUSHi  8
+ 375: PUSHi  0
+ 377: PUSHi  19
+ 379: PUSHi  0
+ 381: PUSHi  5
+ 383: PUSHi  0
+ 385: PUSHi  21
+ 387: PUSHi  0
+ 389: PUSHi  12
+ 391: PUSHi  0
+ 393: PUSHi  14
+ 395: PUSHi  0
+ 397: PUSHi  10
+ 399: PUSHi  0
+ 401: PUSHi  11
+ 403: PUSHi  0
+ 405: PUSHi  3
+ 407: PUSHi  0
+ 409: PUSHi  0
+ 411: PUSHi  0
+ 413: PUSHi  13
+ 415: PUSHi  0
+ 417: .byte 0x8c
+ 418: .byte 0x17
+ 419: PUSHi  0
+ 421: PUSHi  10
+ 423: PUSHi  0
+ 425: PUSHi  11
+ 427: PUSHi  0
+ 429: PUSHi  21
+ 431: PUSHi  0
+ 433: PUSHi  8
+ 435: PUSHi  0
+ 437: PUSHi  2
+ 439: PUSHi  0
+ 441: PUSHi  5
+ 443: PUSHi  0
+ 445: PUSHi  6
+ 447: PUSHi  0
+ 449: PUSHi  1
+ 451: PUSHi  0
+ 453: PUSHi  3
+ 455: PUSHi  0
+ 457: PUSHi  4
+ 459: PUSHi  0
+ 461: PUSHi  12
+ 463: PUSHi  0
+ 465: PUSHi  20
+ 467: PUSHi  0
+ 469: PUSHi  22
+ 471: PUSHi  0
+ 473: PUSHi  16
+ 475: PUSHi  0
+ 477: PUSHi  17
+ 479: PUSHi  0
+ 481: PUSHi  13
+ 483: PUSHi  0
+ 485: PUSHi  19
+ 487: PUSHi  0
+ 489: PUSHi  18
+ 491: PUSHi  0
+ 493: PUSHi  14
+ 495: PUSHi  0
+ 497: PUSHi  0
+ 499: PUSHi  0
+ 501: PUSHi  9
+ 503: PUSHi  0
+ 505: PUSHi  7
+ 507: PUSHi  0
+ 509: PUSHi  15
+ 511: PUSHi  0
+ 513: .byte 0x8c
+ 514: .byte 0x17
+ 515: PUSHi  0
+ 517: .byte 0x8c
+ 518: .byte 0x5
+ 519: PUSHSTR"kT"
+ 524: STORE  slot=0
+ 526: .byte 0xea
+ 527: .byte 0x42
+ 528: .byte 0x63
+ 529: .byte 0x95
+ 530: .byte 0x8a
+ 531: .byte 0x2
+ 532: .byte 0x22
+ 533: .byte 0x60
+ 534: .byte 0x0
+ 535: PUSHi  0
+ 537: JUMP   13 33 5a 41
+ 542: PUSHi  0
+ 544: JUMP   14 d4 2f 96
+ 549: PUSHi  0
+ 551: .byte 0xea
+ 552: .byte 0x42
+ 553: RET/CALL
+ 554: .byte 0x89
+ 555: .byte 0x80
+ 556: .byte 0x3d
+ 557: .byte 0xb3
+ 558: .byte 0x80
+ 559: .byte 0x0
+ 560: .byte 0x58
+ 561: PUSHi  0
+ 563: .byte 0xea
+ 564: .byte 0x42
+ 565: .byte 0x5d
+ 566: .byte 0x57
+ 567: PROLOG
+ 568: .byte 0xd0
+ 569: .byte 0x35
+ 570: .byte 0x80
+ 571: .byte 0x0
+ 572: .byte 0x58
+ 573: PUSHi  0
+ 575: .byte 0x8c
+ 576: .byte 0x5
+ 577: PUSHSTR"Eq"
+ 582: STORE  slot=0
+ 584: FUNC          len=857
+ 589: PROLOG
+ 590: DECLvar
+ 591: LOAD   "SA"
+ 596: STORE  slot=0
+ 598: DECLvar
+ 599: LOAD   "pr"
+ 604: STORE  slot=0
+ 606: DECLvar
+ 607: LOAD   "Lq"
+ 612: STORE  slot=0
+ 614: PUSHSTR"cw"
+ 619: PUSHi  0
+ 621: PUSHSTR"Eq"
+ 626: LOAD   "indexOf"
+ 636: CALL   (1a 01 00 01)
+ 642: PUSHSTR"SA"
+ 647: STORE  slot=0
+ 649: FUNC          len=670
+ 654: PROLOG
+ 655: PUSHSTR"wT"
+ 660: PUSHnum 54 54 a0 54 8f 00 00 02
+ 669: .byte 0xad
+ 670: PUSHi  1
+ 672: .byte 0x58
+ 673: PUSHSTR"SA"
+ 678: .byte 0x84
+ 679: .byte 0xfe
+ 680: .byte 0x0
+ 681: .byte 0x0
+ 682: .byte 0x0
+ 683: .byte 0x2
+ 684: .byte 0x8e
+ 685: PUSHSTR"kT"
+ 690: PUSHSTR"SA"
+ 695: GETm   flag=1
+ 697: PUSHSTR"pr"
+ 702: STORE  slot=0
+ 704: .byte 0x8c
+ 705: .byte 0x0
+ 706: PUSHSTR"Lq"
+ 711: STORE  slot=0
+ 713: PUSHi  0
+ 715: LOAD   "WR"
+ 720: STORE  slot=0
+ 722: PUSHSTR"pr"
+ 727: LOAD   "length"
+ 736: GETm   flag=1
+ 738: PUSHSTR"WR"
+ 743: .byte 0xce
+ 744: .byte 0xbd
+ 745: .byte 0x0
+ 746: .byte 0x0
+ 747: .byte 0x0
+ 748: .byte 0x3
+ 749: .byte 0x4b
+ 750: PROLOG
+ 751: DECLvar
+ 752: LOAD   "MI"
+ 757: STORE  slot=0
+ 759: PUSHSTR"pr"
+ 764: PUSHSTR"WR"
+ 769: GETm   flag=1
+ 771: PUSHSTR"MI"
+ 776: STORE  slot=0
+ 778: FUNC          len=816
+ 783: PROLOG
+ 784: PUSHSTR"wT"
+ 789: PUSHSTR"MI"
+ 794: GETm   flag=1
+ 796: PUSHSTR"Lq"
+ 801: PUSHSTR"WR"
+ 806: GETm   flag=1
+ 808: STORE  slot=0
+ 810: PUSHnum 8f 00 00 03 3e 4f 00 7e
+ 819: .byte 0x0
+ 820: .byte 0x2
+ 821: .byte 0x4d
+ 822: .byte 0x49
+ 823: .byte 0x83
+ 824: .byte 0xfe
+ 825: .byte 0x0
+ 826: .byte 0x0
+ 827: .byte 0x0
+ 828: .byte 0x3
+ 829: .byte 0xf
+ 830: PUSHnum 7e 00 02 57 52 33 02 8f
+ 839: .byte 0x0
+ 840: .byte 0x0
+ 841: .byte 0x2
+ 842: PROLOG
+ 843: PUSHSTR"Lq"
+ 848: PUSHnum 54 a0 54 8f 00 00 03 ae
+ 857: PUSHSTR"kT"
+ 862: PUSHi  0
+ 864: PUSHSTR"Array"
+ 872: LOAD   "isArray"
+ 882: CALL   (1a 01 00 01)
+ 888: .byte 0xbd
+ 889: .byte 0x1
+ 890: .byte 0x0
+ 891: .byte 0x0
+ 892: .byte 0x3
+ 893: .byte 0x9d
+ 894: PUSHSTR"Eq"
+ 899: PUSHi  0
+ 901: PUSHSTR"Array"
+ 909: LOAD   "isArray"
+ 919: CALL   (1a 01 00 01)
+ 925: .byte 0xed
+ 926: .byte 0xfe
+ 927: .byte 0x0
+ 928: .byte 0x0
+ 929: .byte 0x0
+ 930: .byte 0x2
+ 931: .byte 0x4d
+ 932: PROLOG
+ 933: PUSHSTR"wT"
+ 938: PUSHnum 54 a0 54 54 a0 e8 00 02
+ 947: .byte 0x0
+ 948: .byte 0x0
+ 949: .byte 0x0
+ 950: .byte 0x5
+ 951: LOAD   "Bk"
+ 956: STORE  slot=0
+ 958: .byte 0x6a
+
+===== BLOB 1 (2481 bytes) =====
+   0: FUNC          len=122
+   5: PROLOG
+   6: RET/CALL
+   7: LOAD   ""
+  10: PUSHi  0
+  12: LOAD   """
+  16: PUSHi  0
+  18: LOAD   ""
+  21: PUSHi  0
+  23: LOAD   "\"
+  27: PUSHi  0
+  29: PUSHSTR"window"
+  38: LOAD   "navigator"
+  50: GETm   flag=1
+  52: LOAD   "userAgent"
+  64: GETm   flag=1
+  66: LOAD   "split"
+  74: CALL   (1a 01 00 01)
+  80: LOAD   "join"
+  87: CALL   (1a 01 00 01)
+  93: LOAD   "split"
+ 101: CALL   (1a 01 00 01)
+ 107: LOAD   "join"
+ 114: CALL   (1a 01 00 01)
+ 120: PUSHnum a0 e8 00 00 00 00 00 05
+ 129: LOAD   "qR"
+ 134: STORE  slot=0
+ 136: FUNC          len=178
+ 141: PROLOG
+ 142: RET/CALL
+ 143: LOAD   "Bv"
+ 148: STORE  slot=0
+ 150: PUSHi  2
+ 152: PUSHi  0
+ 154: PUSHSTR"Bv"
+ 159: LOAD   "toString"
+ 170: CALL   (1a 01 00 01)
+ 176: PUSHnum a0 e8 00 01 00 00 00 8d
+ 185: LOAD   "QO"
+ 190: STORE  slot=0
+ 192: FUNC          len=334
+ 197: PROLOG
+ 198: RET/CALL
+ 199: LOAD   "WA"
+ 204: STORE  slot=0
+ 206: DECLvar
+ 207: LOAD   "gI"
+ 212: STORE  slot=0
+ 214: JUMP   00 00 15 05
+ 219: PUSHSTR"gI"
+ 224: STORE  slot=0
+ 226: PUSHi  0
+ 228: LOAD   "bO"
+ 233: STORE  slot=0
+ 235: PUSHSTR"WA"
+ 240: LOAD   "length"
+ 249: GETm   flag=1
+ 251: PUSHSTR"bO"
+ 256: .byte 0xce
+ 257: .byte 0xbd
+ 258: .byte 0x0
+ 259: .byte 0x0
+ 260: .byte 0x0
+ 261: .byte 0x1
+ 262: .byte 0x44
+ 263: PROLOG
+ 264: PUSHSTR"bO"
+ 269: PUSHi  0
+ 271: PUSHSTR"WA"
+ 276: LOAD   "charCodeAt"
+ 289: CALL   (1a 01 00 01)
+ 295: PUSHi  33
+ 297: PUSHSTR"gI"
+ 302: .byte 0x1
+ 303: .byte 0x97
+ 304: PUSHSTR"gI"
+ 309: STORE  slot=0
+ 311: PUSHnum 7e 00 02 62 4f 33 02 8f
+ 320: .byte 0x0
+ 321: .byte 0x0
+ 322: .byte 0x0
+ 323: .byte 0xeb
+ 324: PUSHi  0
+ 326: PUSHSTR"gI"
+ 331: .byte 0xd5
+ 332: PUSHnum a0 e8 00 01 00 00 00 c5
+ 341: LOAD   "dk"
+ 346: STORE  slot=0
+ 348: FUNC          len=2466
+ 353: PROLOG
+ 354: RET/CALL
+ 355: LOAD   "XO"
+ 360: STORE  slot=0
+ 362: LOAD   "nV"
+ 367: STORE  slot=0
+ 369: LOAD   "xT"
+ 374: STORE  slot=0
+ 376: LOAD   "Ir"
+ 381: STORE  slot=0
+ 383: DECLvar
+ 384: LOAD   "GQ"
+ 389: STORE  slot=0
+ 391: LOAD   "n"
+ 395: PUSHSTR"GQ"
+ 400: STORE  slot=0
+ 402: FUNC          len=2442
+ 407: PROLOG
+ 408: DECLvar
+ 409: LOAD   "IT"
+ 414: STORE  slot=0
+ 416: DECLvar
+ 417: LOAD   "Or"
+ 422: STORE  slot=0
+ 424: DECLvar
+ 425: LOAD   "jr"
+ 430: STORE  slot=0
+ 432: DECLvar
+ 433: LOAD   "hO"
+ 438: STORE  slot=0
+ 440: DECLvar
+ 441: LOAD   "rO"
+ 446: STORE  slot=0
+ 448: DECLvar
+ 449: LOAD   "M8"
+ 454: STORE  slot=0
+ 456: DECLvar
+ 457: LOAD   "jI"
+ 462: STORE  slot=0
+ 464: PUSHSTR"qR"
+ 469: .byte 0x1a
+ 470: .byte 0x1
+ 471: .byte 0x0
+ 472: .byte 0x0
+ 473: PUSHSTR"IT"
+ 478: STORE  slot=0
+ 480: LOAD   "a3cd9efghiYjklm7opqrs1uvwQxyBz2"
+ 514: PUSHSTR"Or"
+ 519: STORE  slot=0
+ 521: PUSHSTR"xT"
+ 526: PUSHi  0
+ 528: PUSHSTR"String"
+ 537: .byte 0x1a
+ 538: .byte 0x1
+ 539: .byte 0x0
+ 540: .byte 0x1
+ 541: PUSHi  32
+ 543: .byte 0x58
+ 544: PUSHi  0
+ 546: PUSHSTR"IT"
+ 551: LOAD   "slice"
+ 559: CALL   (1a 01 00 01)
+ 565: PUSHSTR"window"
+ 574: LOAD   "bmak"
+ 581: GETm   flag=1
+ 583: LOAD   "startTs"
+ 593: GETm   flag=0
+ 595: PUSHi  0
+ 597: PUSHSTR"String"
+ 606: .byte 0x1a
+ 607: .byte 0x1
+ 608: .byte 0x0
+ 609: .byte 0x1
+ 610: PUSHSTR"Ir"
+ 615: PUSHi  0
+ 617: PUSHSTR"String"
+ 626: .byte 0x1a
+ 627: .byte 0x1
+ 628: .byte 0x0
+ 629: .byte 0x1
+ 630: POP/END
+ 631: POP/END
+ 632: POP/END
+ 633: PUSHSTR"jr"
+ 638: STORE  slot=0
+ 640: PUSHSTR"jr"
+ 645: PUSHi  0
+ 647: PUSHSTR"dk"
+ 652: .byte 0x1a
+ 653: .byte 0x1
+ 654: .byte 0x0
+ 655: .byte 0x1
+ 656: PUSHSTR"hO"
+ 661: STORE  slot=0
+ 663: PUSHSTR"hO"
+ 668: PUSHi  0
+ 670: PUSHSTR"QO"
+ 675: .byte 0x1a
+ 676: .byte 0x1
+ 677: .byte 0x0
+ 678: .byte 0x1
+ 679: PUSHSTR"rO"
+ 684: STORE  slot=0
+ 686: LOAD   ""
+ 689: PUSHi  0
+ 691: PUSHSTR"Or"
+ 696: LOAD   "split"
+ 704: CALL   (1a 01 00 01)
+ 710: PUSHSTR"M8"
+ 715: STORE  slot=0
+ 717: .byte 0x8c
+ 718: .byte 0x0
+ 719: PUSHSTR"jI"
+ 724: STORE  slot=0
+ 726: PUSHi  0
+ 728: LOAD   "Qk"
+ 733: STORE  slot=0
+ 735: PUSHSTR"Or"
+ 740: LOAD   "length"
+ 749: GETm   flag=1
+ 751: PUSHSTR"Qk"
+ 756: .byte 0xce
+ 757: .byte 0xbd
+ 758: .byte 0x0
+ 759: .byte 0x0
+ 760: .byte 0x0
+ 761: .byte 0x3
+ 762: op_9a
+ 763: PROLOG
+ 764: FUNC          len=808
+ 769: PROLOG
+ 770: PUSHSTR"M8"
+ 775: PUSHSTR"Qk"
+ 780: GETm   flag=0
+ 782: PUSHi  0
+ 784: PUSHSTR"jI"
+ 789: LOAD   "push"
+ 796: CALL   (1a 00 00 01)
+ 802: PUSHnum 8f 00 00 03 8d ff 00 01
+ 811: .byte 0x31
+ 812: PUSHSTR"rO"
+ 817: PUSHSTR"rO"
+ 822: LOAD   "length"
+ 831: GETm   flag=1
+ 833: PUSHSTR"Qk"
+ 838: op_d7
+ 839: GETm   flag=1
+ 841: .byte 0x84
+ 842: .byte 0xfe
+ 843: .byte 0x0
+ 844: .byte 0x0
+ 845: .byte 0x0
+ 846: .byte 0x3
+ 847: .byte 0x1
+ 848: FUNC          len=892
+ 853: PROLOG
+ 854: PUSHSTR"M8"
+ 859: PUSHSTR"Qk"
+ 864: GETm   flag=0
+ 866: PUSHi  0
+ 868: PUSHSTR"jI"
+ 873: LOAD   "push"
+ 880: CALL   (1a 00 00 01)
+ 886: PUSHnum 8f 00 00 03 8d 4f 00 4f
+ 895: .byte 0x3
+ 896: PUSHSTR"Qk"
+ 901: op_d7
+ 902: .byte 0x84
+ 903: .byte 0xfe
+ 904: .byte 0x0
+ 905: .byte 0x0
+ 906: .byte 0x0
+ 907: .byte 0x3
+ 908: .byte 0x55
+ 909: PUSHnum 7e 00 02 51 6b 33 02 8f
+ 918: .byte 0x0
+ 919: .byte 0x0
+ 920: .byte 0x2
+ 921: .byte 0xdf
+ 922: FUNC          len=2390
+ 927: PROLOG
+ 928: DECLvar
+ 929: LOAD   "NR"
+ 934: STORE  slot=0
+ 936: DECLvar
+ 937: LOAD   "qV"
+ 942: STORE  slot=0
+ 944: DECLvar
+ 945: LOAD   "nq"
+ 950: STORE  slot=0
+ 952: DECLvar
+ 953: LOAD   "EO"
+ 958: STORE  slot=0
+ 960: DECLvar
+ 961: LOAD   "NT"
+ 966: STORE  slot=0
+ 968: DECLvar
+ 969: LOAD   "XT"
+ 974: STORE  slot=0
+ 976: DECLvar
+ 977: LOAD   "TT"
+ 982: STORE  slot=0
+ 984: DECLvar
+ 985: LOAD   "Gw"
+ 990: STORE  slot=0
+ 992: DECLvar
+ 993: LOAD   "wk"
+ 998: STORE  slot=0
+1000: DECLvar
+1001: LOAD   "PN"
+1006: STORE  slot=0
+1008: DECLvar
+1009: LOAD   "hv"
+1014: STORE  slot=0
+1016: DECLvar
+1017: LOAD   "jU"
+1022: STORE  slot=0
+1024: DECLvar
+1025: LOAD   "WT"
+1030: STORE  slot=0
+1032: LOAD   ""
+1035: PUSHSTR"NR"
+1040: STORE  slot=0
+1042: LOAD   "div"
+1048: PUSHi  0
+1050: PUSHSTR"document"
+1061: LOAD   "createElement"
+1077: CALL   (1a 01 00 01)
+1083: PUSHSTR"qV"
+1088: STORE  slot=0
+1090: PUSHi  5
+1092: PUSHi  15
+1094: PUSHi  5
+1096: PUSHi  3
+1098: .byte 0x1
+1099: POP/END
+1100: POP/END
+1101: PUSHSTR"nq"
+1106: STORE  slot=0
+1108: PUSHSTR"Math"
+1115: LOAD   "PI"
+1120: GETm   flag=0
+1122: PUSHi  0
+1124: PUSHSTR"Math"
+1131: LOAD   "cos"
+1137: CALL   (1a 01 00 01)
+1143: PUSHSTR"EO"
+1148: STORE  slot=0
+1150: PUSHi  2
+1152: PUSHSTR"NT"
+1157: STORE  slot=0
+1159: PUSHi  1
+1161: PUSHi  10
+1163: PUSHi  26
+1165: op_d4
+1166: PUSHSTR"Math"
+1173: LOAD   "random"
+1182: CALL   (1a 01 00 00)
+1188: .byte 0x1
+1189: PUSHi  0
+1191: PUSHSTR"Math"
+1198: LOAD   "floor"
+1206: CALL   (1a 01 00 01)
+1212: POP/END
+1213: PUSHSTR"XT"
+1218: STORE  slot=0
+1220: PUSHi  9
+1222: PUSHi  0
+1224: PUSHSTR"Math"
+1231: LOAD   "sqrt"
+1238: CALL   (1a 01 00 01)
+1244: PUSHi  2
+1246: PUSHi  0
+1248: PUSHi  2
+1250: PUSHi  0
+1252: PUSHSTR"Math"
+1259: LOAD   "pow"
+1265: CALL   (1a 01 00 02)
+1271: POP/END
+1272: PUSHSTR"nq"
+1277: .byte 0xc4
+1278: PUSHi  0
+1280: PUSHi  10
+1282: PUSHi  0
+1284: PUSHSTR"parseInt"
+1295: .byte 0x1a
+1296: .byte 0x1
+1297: .byte 0x0
+1298: .byte 0x2
+1299: PUSHSTR"nq"
+1304: STORE  slot=0
+1306: PUSHi  1
+1308: .byte 0x58
+1309: PUSHSTR"EO"
+1314: .byte 0x1
+1315: PUSHSTR"EO"
+1320: STORE  slot=0
+1322: FUNC          len=1337
+1327: PUSHSTR"nq"
+1332: FUNC          len=1383
+1337: DECLvar
+1338: PUSHSTR"qV"
+1343: LOAD   "getElementsByTagName"
+1366: GETm   flag=1
+1368: .byte 0xa4
+1369: .byte 0xfe
+1370: .byte 0x0
+1371: .byte 0x0
+1372: .byte 0x0
+1373: .byte 0x5
+1374: .byte 0x2f
+1375: PUSHi  12
+1377: JUMP   00 00 02 1f
+1382: op_d4
+1383: PUSHSTR"TT"
+1388: STORE  slot=0
+1390: FUNC          len=1405
+1395: PUSHSTR"EO"
+1400: FUNC          len=1442
+1405: DECLvar
+1406: PUSHSTR"qV"
+1411: LOAD   "ATTRIBUTE_NODE"
+1428: GETm   flag=1
+1430: .byte 0xa4
+1431: .byte 0xfe
+1432: .byte 0x0
+1433: .byte 0x0
+1434: .byte 0x0
+1435: .byte 0x5
+1436: .byte 0x73
+1437: PUSHi  12
+1439: PUSHi  111
+1441: op_d4
+1442: PUSHSTR"Gw"
+1447: STORE  slot=0
+1449: FUNC          len=1470
+1454: PUSHSTR"XT"
+1459: PUSHSTR"NT"
+1464: POP/END
+1465: FUNC          len=1497
+1470: DECLvar
+1471: PUSHSTR"qV"
+1476: LOAD   "baseURI"
+1486: GETm   flag=1
+1488: .byte 0xa4
+1489: .byte 0xfe
+1490: .byte 0x0
+1491: .byte 0x0
+1492: .byte 0x0
+1493: .byte 0x5
+1494: .byte 0xae
+1495: PUSHi  27
+1497: PUSHSTR"wk"
+1502: STORE  slot=0
+1504: PUSHSTR"xT"
+1509: PUSHi  0
+1511: PUSHSTR"String"
+1520: .byte 0x1a
+1521: .byte 0x1
+1522: .byte 0x0
+1523: .byte 0x1
+1524: PUSHSTR"nV"
+1529: PUSHi  0
+1531: PUSHSTR"String"
+1540: .byte 0x1a
+1541: .byte 0x1
+1542: .byte 0x0
+1543: .byte 0x1
+1544: PUSHSTR"XO"
+1549: PUSHi  0
+1551: PUSHSTR"String"
+1560: .byte 0x1a
+1561: .byte 0x1
+1562: .byte 0x0
+1563: .byte 0x1
+1564: POP/END
+1565: POP/END
+1566: PUSHSTR"PN"
+1571: STORE  slot=0
+1573: PUSHSTR"PN"
+1578: PUSHi  0
+1580: PUSHSTR"dk"
+1585: .byte 0x1a
+1586: .byte 0x1
+1587: .byte 0x0
+1588: .byte 0x1
+1589: PUSHSTR"hO"
+1594: POP/END
+1595: PUSHSTR"hO"
+1600: STORE  slot=0
+1602: PUSHSTR"hO"
+1607: PUSHi  0
+1609: PUSHSTR"QO"
+1614: .byte 0x1a
+1615: .byte 0x1
+1616: .byte 0x0
+1617: .byte 0x1
+1618: PUSHSTR"hv"
+1623: STORE  slot=0
+1625: PUSHi  6
+1627: PUSHSTR"hv"
+1632: LOAD   "length"
+1641: GETm   flag=1
+1643: .byte 0xce
+1644: .byte 0xbd
+1645: .byte 0x0
+1646: .byte 0x0
+1647: .byte 0x0
+1648: .byte 0x6
+1649: .byte 0x8a
+1650: PROLOG
+1651: LOAD   "0"
+1655: PUSHSTR"hv"
+1660: POP/END
+1661: PUSHSTR"hv"
+1666: STORE  slot=0
+1668: PUSHnum 8f 00 00 06 59 4f 00 ff
+1677: .byte 0x0
+1678: .byte 0x2
+1679: .byte 0x7a
+1680: .byte 0x71
+1681: STORE  slot=0
+1683: PUSHi  6
+1685: PUSHSTR"zq"
+1690: .byte 0xce
+1691: .byte 0xbd
+1692: .byte 0x0
+1693: .byte 0x0
+1694: .byte 0x0
+1695: .byte 0x8
+1696: .byte 0x49
+1697: PROLOG
+1698: DECLvar
+1699: LOAD   "nO"
+1704: STORE  slot=0
+1706: DECLvar
+1707: LOAD   "hI"
+1712: STORE  slot=0
+1714: DECLvar
+1715: LOAD   "NV"
+1720: STORE  slot=0
+1722: DECLvar
+1723: LOAD   "hV"
+1728: STORE  slot=0
+1730: DECLvar
+1731: LOAD   "Wq"
+1736: STORE  slot=0
+1738: DECLvar
+1739: LOAD   "Vk"
+1744: STORE  slot=0
+1746: PUSHSTR"hv"
+1751: PUSHSTR"zq"
+1756: GETm   flag=1
+1758: PUSHSTR"nO"
+1763: STORE  slot=0
+1765: PUSHSTR"jI"
+1770: PUSHSTR"jI"
+1775: LOAD   "length"
+1784: GETm   flag=1
+1786: PUSHSTR"zq"
+1791: op_d7
+1792: GETm   flag=1
+1794: LOAD   "charCodeAt"
+1807: CALL   (1a 01 00 00)
+1813: PUSHSTR"hI"
+1818: STORE  slot=0
+1820: PUSHSTR"nO"
+1825: PUSHi  0
+1827: PUSHi  10
+1829: PUSHi  0
+1831: PUSHSTR"parseInt"
+1842: .byte 0x1a
+1843: .byte 0x1
+1844: .byte 0x0
+1845: .byte 0x2
+1846: PUSHSTR"hI"
+1851: .byte 0x55
+1852: PUSHSTR"TT"
+1857: PUSHSTR"hI"
+1862: .byte 0xaa
+1863: .byte 0xec
+1864: PUSHSTR"NV"
+1869: STORE  slot=0
+1871: PUSHSTR"Gw"
+1876: PUSHSTR"hI"
+1881: .byte 0x1
+1882: PUSHSTR"nO"
+1887: PUSHi  0
+1889: PUSHi  10
+1891: PUSHi  0
+1893: PUSHSTR"parseInt"
+1904: .byte 0x1a
+1905: .byte 0x1
+1906: .byte 0x0
+1907: .byte 0x2
+1908: PUSHi  3
+1910: .byte 0x1
+1911: PUSHSTR"hI"
+1916: .byte 0xaa
+1917: op_d4
+1918: PUSHSTR"hV"
+1923: STORE  slot=0
+1925: PUSHSTR"XT"
+1930: PUSHSTR"wk"
+1935: op_d4
+1936: PUSHSTR"hI"
+1941: POP/END
+1942: PUSHSTR"nO"
+1947: PUSHi  0
+1949: PUSHi  10
+1951: PUSHi  0
+1953: PUSHSTR"parseInt"
+1964: .byte 0x1a
+1965: .byte 0x1
+1966: .byte 0x0
+1967: .byte 0x2
+1968: PUSHi  7
+1970: .byte 0x1
+1971: .byte 0x97
+1972: PUSHSTR"Wq"
+1977: STORE  slot=0
+1979: PUSHSTR"jI"
+1984: LOAD   "length"
+1993: GETm   flag=1
+1995: PUSHSTR"Wq"
+2000: PUSHSTR"hV"
+2005: PUSHSTR"NV"
+2010: .byte 0x1
+2011: op_d4
+2012: PUSHi  0
+2014: PUSHSTR"Math"
+2021: LOAD   "abs"
+2027: CALL   (1a 01 00 01)
+2033: op_d7
+2034: PUSHSTR"Vk"
+2039: STORE  slot=0
+2041: PUSHSTR"jI"
+2046: PUSHSTR"Vk"
+2051: PUSHi  0
+2053: PUSHi  10
+2055: PUSHi  0
+2057: PUSHSTR"parseInt"
+2068: .byte 0x1a
+2069: .byte 0x1
+2070: .byte 0x0
+2071: .byte 0x2
+2072: PUSHi  0
+2074: PUSHSTR"Math"
+2081: LOAD   "abs"
+2087: CALL   (1a 01 00 01)
+2093: GETm   flag=1
+2095: PUSHSTR"NR"
+2100: POP/END
+2101: PUSHSTR"NR"
+2106: STORE  slot=0
+2108: PUSHnum 7e 00 02 7a 71 33 02 8f
+2117: .byte 0x0
+2118: .byte 0x0
+2119: .byte 0x6
+2120: .byte 0x93
+2121: LOAD   ""
+2124: PUSHSTR"jU"
+2129: STORE  slot=0
+2131: PUSHSTR"XO"
+2136: PUSHSTR"window"
+2145: LOAD   "bmak"
+2152: GETm   flag=1
+2154: LOAD   "startTs"
+2164: GETm   flag=1
+2166: POP/END
+2167: PUSHi  0
+2169: PUSHSTR"String"
+2178: .byte 0x1a
+2179: .byte 0x1
+2180: .byte 0x0
+2181: .byte 0x1
+2182: PUSHSTR"xT"
+2187: PUSHi  0
+2189: PUSHSTR"String"
+2198: .byte 0x1a
+2199: .byte 0x1
+2200: .byte 0x0
+2201: .byte 0x1
+2202: POP/END
+2203: PUSHSTR"WT"
+2208: STORE  slot=0
+2210: PUSHi  0
+2212: LOAD   "KE"
+2217: STORE  slot=0
+2219: PUSHSTR"WT"
+2224: LOAD   "length"
+2233: GETm   flag=1
+2235: PUSHSTR"KE"
+2240: .byte 0xce
+2241: .byte 0xbd
+2242: .byte 0x0
+2243: .byte 0x0
+2244: .byte 0x0
+2245: .byte 0x9
+2246: .byte 0x3e
+2247: PROLOG
+2248: DECLvar
+2249: LOAD   "DT"
+2254: STORE  slot=0
+2256: PUSHSTR"jI"
+2261: LOAD   "length"
+2270: GETm   flag=1
+2272: PUSHSTR"KE"
+2277: PUSHi  0
+2279: PUSHSTR"WT"
+2284: LOAD   "charAt"
+2293: CALL   (1a 01 00 01)
+2299: PUSHi  0
+2301: PUSHi  10
+2303: PUSHi  0
+2305: PUSHSTR"parseInt"
+2316: .byte 0x1a
+2317: .byte 0x1
+2318: .byte 0x0
+2319: .byte 0x2
+2320: op_d7
+2321: PUSHSTR"DT"
+2326: STORE  slot=0
+2328: PUSHSTR"jI"
+2333: PUSHSTR"DT"
+2338: GETm   flag=1
+2340: PUSHSTR"jU"
+2345: POP/END
+2346: PUSHSTR"jU"
+2351: STORE  slot=0
+2353: PUSHnum 7e 00 02 4b 45 33 02 8f
+2362: .byte 0x0
+2363: .byte 0x0
+2364: .byte 0x8
+2365: .byte 0xab
+2366: PUSHSTR"NR"
+2371: PUSHSTR"jU"
+2376: POP/END
+2377: PUSHSTR"GQ"
+2382: STORE  slot=0
+2384: PUSHnum 8f 00 00 09 72 7e 00 06
+2393: .byte 0x77
+2394: .byte 0x69
+2395: .byte 0x6e
+2396: .byte 0x64
+2397: op_6f
+2398: .byte 0x77
+2399: LOAD   "navigator"
+2411: .byte 0x6c
+2412: .byte 0xfe
+2413: .byte 0x0
+2414: .byte 0x0
+2415: .byte 0x0
+2416: .byte 0x3
+2417: .byte 0x9f
+2418: PUSHnum a0 d2 ff 00 02 4b 38 96
+2427: .byte 0x0
+2428: LOAD   "e"
+2432: PUSHSTR"GQ"
+2437: STORE  slot=0
+2439: PUSHnum a0 a0 29 00 00 09 89 29
+2448: .byte 0x0
+2449: .byte 0x0
+2450: .byte 0x9
+2451: .byte 0x74
+2452: JUMP   00 00 01 97
+2457: .byte 0x93
+2458: .byte 0x0
+2459: PUSHSTR"GQ"
+2464: PUSHnum a0 e8 00 04 00 00 01 61
+2473: LOAD   "CE"
+2478: STORE  slot=0
+2480: .byte 0x6a
